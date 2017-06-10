@@ -1,6 +1,6 @@
 For testing purposes, it's a good idea to have a set of (preferably few) features providing a wide variety of different fixture features.
 
-You can update the list by running `node cli/generate-test-fixtures.js -c` (as soon as [#142](https://github.com/FloEdelmann/open-fixture-library/pull/142) is merged).
+You can update the list by running `node cli/generate-test-fixtures.js` (as soon as [#142](https://github.com/FloEdelmann/open-fixture-library/pull/142) is merged).
 
 The list has to be extended by the "Uses switching channels" feature as soon as [#110](https://github.com/FloEdelmann/open-fixture-library/pull/110) is merged.
 
