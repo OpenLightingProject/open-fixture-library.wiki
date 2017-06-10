@@ -1,9 +1,10 @@
 For testing purposes, it's a good idea to have a set of (preferably few) features providing a wide variety of different fixture features.
 
-Please only add fixtures with at least one new feature or three existing features.
+You can update the list by running `node cli/generate-test-fixtures.js -c` (as soon as [#142](https://github.com/FloEdelmann/open-fixture-library/pull/142) is merged).
 
-|   | Heads | Channels used in multiple modes | 16-bit channels | fine before coarse | Multiple Categories | Switching channels ([upcoming](https://github.com/FloEdelmann/open-fixture-library/pull/110)) | `null` (unused) channels
-| - | - | - | - | - | - | - | -
-| [cameo/thunder-wash-600-w](https://github.com/FloEdelmann/open-fixture-library/blob/master/fixtures/cameo/thunder-wash-600-w.json) | :white_check_mark: | :white_check_mark: | :x: | :x: | :white_check_mark: | :x: | :x:
-| [futurelight/pro-slim-par-7-hcl](https://github.com/FloEdelmann/open-fixture-library/blob/switching-channels/fixtures/futurelight/pro-slim-par-7-hcl) | :x: | :white_check_mark: | :x: | :x: | :x: | :white_check_mark: | :x:
-| [lightmaxx/vega-zoom-wash](https://github.com/FloEdelmann/open-fixture-library/blob/master/fixtures/lightmaxx/vega-zoom-wash.json) | :x: | :x: | :white_check_mark: | :x: | :white_check_mark: | :x: | :x:
+The list has to be extended by the "Uses switching channels" feature as soon as [#110](https://github.com/FloEdelmann/open-fixture-library/pull/110) is merged.
+
+| | Multiple categories | <abbr title="Whether fine channel aliases are defined">Fine channels</abbr> | <abbr title="Whether there are heads defined">Heads</abbr> | <abbr title="Whether there is at least one channel that is used in different modes">Reused channels</abbr> | <abbr title="Fine channel used in a mode before its coarse channel">Fine before coarse</abbr> | <abbr title="Channel list of a mode contains null, so it has an unused channel">`null` channels</abbr>
+|-|-|-|-|-|-|-
+[eurolite/led-tmh-18](https://github.com/FloEdelmann/open-fixture-library/blob/master/fixtures/eurolite/led-tmh-18.json) | :x: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :x: | :x:
+[cameo/thunder-wash-600-w](https://github.com/FloEdelmann/open-fixture-library/blob/master/fixtures/cameo/thunder-wash-600-w.json) | :white_check_mark: | :x: | :white_check_mark: | :white_check_mark: | :x: | :x:
